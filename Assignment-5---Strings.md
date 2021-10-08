@@ -1,6 +1,6 @@
 Name: Regina Ho
 
-Welcome to the CS101L Assignment 4!
+Welcome to the CS101L Assignment 5!
 
 Question: Strings
 
