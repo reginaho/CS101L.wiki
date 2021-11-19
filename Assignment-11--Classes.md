@@ -1,6 +1,6 @@
 Name: Regina Ho
 
-Welcome to the CS101L Assignment 9!
+Welcome to the CS101L Assignment 11!
 
 # CLASSES
 In this lab, we will create a clock class that can keep track of hours, minutes and seconds. Also, we should be able to create an instance with values for hour, minutes and seconds.  Furthermore, we want to make a new class with a __init__ method and want to set the attributes for hour, minute, and second in the init.
